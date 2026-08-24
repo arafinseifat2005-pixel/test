@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Courses — Rayhan Academy</title>
+<meta name="description" content="Explore Rayhan Academy's SSC, HSC, English & IELTS, admission preparation and Computer & ICT courses — durations, subjects and details.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER / NAV ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav-inner">
+    <a href="index.html#home" class="brand" data-nav-link>
+      <span class="brand-mark">RA</span>
+      <span class="brand-text">
+        <span class="brand-name">Rayhan Academy</span>
+        <span class="brand-tagline">Learn Today, Lead Tomorrow</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <ul class="nav-list">
+        <li><a href="index.html#home" class="nav-link" data-nav-link>Home</a></li>
+        <li><a href="courses.html" class="nav-link active" data-nav-link>Courses</a></li>
+        <li><a href="testimonials.html" class="nav-link" data-nav-link>Previous Students</a></li>
+        <li><a href="index.html#about" class="nav-link" data-nav-link>About &amp; Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="section page-hero">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html#home" data-nav-link>Home</a> / Courses</p>
+    <p class="eyebrow">What We Teach</p>
+    <h1>Our Courses</h1>
+    <p>Choose a program that fits your goal — every course comes with a clear duration and subject list.</p>
+  </div>
+</section>
+
+<!-- ================= COURSES ================= -->
+<section id="courses" class="section courses" style="padding-top:0;">
+  <div class="container">
+
+    <div class="course-filters" role="tablist" aria-label="Filter courses">
+      <button class="filter-btn active" data-filter="all">All Courses</button>
+      <button class="filter-btn" data-filter="academic">Academic</button>
+      <button class="filter-btn" data-filter="language">Language</button>
+      <button class="filter-btn" data-filter="admission">Admission</button>
+      <button class="filter-btn" data-filter="computer">Computer &amp; ICT</button>
+    </div>
+
+    <div class="course-grid" id="courseGrid">
+
+      <article class="course-card reveal" id="course-ssc" data-category="academic">
+        <div class="course-icon">📐</div>
+        <h3>SSC Academic Program</h3>
+        <p class="course-desc">Complete academic support for SSC students.</p>
+        <div class="course-meta">
+          <span class="meta-pill">⏱ 10 Months</span>
+        </div>
+        <p class="course-subjects"><strong>Subjects:</strong> Mathematics, English, Science, ICT</p>
+        <button class="btn btn-outline btn-small" data-view-details
+          data-title="SSC Academic Program"
+          data-desc="Complete academic support for SSC students, covering core subjects with regular class tests and board-pattern practice exams."
+          data-duration="10 Months"
+          data-subjects="Mathematics, English, Science, ICT">
+          View Details
+        </button>
+      </article>
+
+      <article class="course-card reveal" id="course-hsc" data-category="academic">
+        <div class="course-icon">🧮</div>
+        <h3>HSC Academic Program</h3>
+        <p class="course-desc">Structured preparation for HSC students.</p>
+        <div class="course-meta">
+          <span class="meta-pill">⏱ 12 Months</span>
+        </div>
+        <p class="course-subjects"><strong>Subjects:</strong> English, ICT, Mathematics, Physics</p>
+        <button class="btn btn-outline btn-small" data-view-details
+          data-title="HSC Academic Program"
+          data-desc="A structured, exam-oriented HSC program with full syllabus coverage, model tests and one-to-one doubt-solving sessions."
+          data-duration="12 Months"
+          data-subjects="English, ICT, Mathematics, Physics">
+          View Details
+        </button>
+      </article>
+
+      <article class="course-card reveal" id="course-english" data-category="language">
+        <div class="course-icon">🗣️</div>
+        <h3>English Language &amp; IELTS</h3>
+        <p class="course-desc">Improve English communication, grammar, vocabulary and IELTS skills.</p>
+        <div class="course-meta">
+          <span class="meta-pill">⏱ 4 Months</span>
+        </div>
+        <p class="course-subjects"><strong>Focus:</strong> Speaking, Grammar, Vocabulary, IELTS Modules</p>
+        <button class="btn btn-outline btn-small" data-view-details
+          data-title="English Language & IELTS"
+          data-desc="Build everyday communication skills and IELTS exam strategy through guided speaking practice, grammar drills and mock tests."
+          data-duration="4 Months"
+          data-subjects="Speaking, Grammar, Vocabulary, IELTS Modules">
+          View Details
+        </button>
+      </article>
+
+      <article class="course-card reveal" id="course-admission" data-category="admission">
+        <div class="course-icon">🏛️</div>
+        <h3>Admission Preparation</h3>
+        <p class="course-desc">Focused preparation for university admission examinations.</p>
+        <div class="course-meta">
+          <span class="meta-pill">⏱ 6 Months</span>
+        </div>
+        <p class="course-subjects"><strong>Focus:</strong> MCQ Practice, Subject Review, Mock Admission Tests</p>
+        <button class="btn btn-outline btn-small" data-view-details
+          data-title="Admission Preparation"
+          data-desc="Targeted revision and timed mock tests to help students approach university admission exams with confidence."
+          data-duration="6 Months"
+          data-subjects="MCQ Practice, Subject Review, Mock Admission Tests">
+          View Details
+        </button>
+      </article>
+
+      <article class="course-card reveal" id="course-ict" data-category="computer">
+        <div class="course-icon">💻</div>
+        <h3>Basic Computer &amp; ICT</h3>
+        <p class="course-desc">Learn computer fundamentals, office applications and ICT concepts.</p>
+        <div class="course-meta">
+          <span class="meta-pill">⏱ 3 Months</span>
+        </div>
+        <p class="course-subjects"><strong>Focus:</strong> Computer Basics, MS Office, ICT Concepts</p>
+        <button class="btn btn-outline btn-small" data-view-details
+          data-title="Basic Computer & ICT"
+          data-desc="A hands-on introduction to computers and office software, plus the ICT theory needed for school and board exams."
+          data-duration="3 Months"
+          data-subjects="Computer Basics, MS Office, ICT Concepts">
+          View Details
+        </button>
+      </article>
+
+    </div>
+    <p class="empty-state" id="courseEmptyState" hidden>No courses found in this category yet.</p>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section cta">
+  <div class="container cta-inner reveal">
+    <h2>Not sure which course is right for you?</h2>
+    <p>Talk to our team about the right course for you — no pressure, just guidance.</p>
+    <a href="tel:+8801700123456" class="btn btn-primary btn-large">Contact Us Today</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">RA</span>
+      <div>
+        <p class="footer-name">Rayhan Academy</p>
+        <p class="footer-tagline">Learn Today, Lead Tomorrow</p>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html#home" data-nav-link>Home</a></li>
+        <li><a href="courses.html" data-nav-link>Courses</a></li>
+        <li><a href="testimonials.html" data-nav-link>Previous Students</a></li>
+        <li><a href="index.html#about" data-nav-link>About &amp; Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Station Road, Rajshahi, Bangladesh</p>
+      <p><a href="tel:+8801700123456">+880 1700-123456</a></p>
+      <p><a href="mailto:info@rayhanacademy.example">info@rayhanacademy.example</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 Rayhan Academy. Demo Project.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<!-- ================= COURSE DETAILS MODAL ================= -->
+<div class="modal-overlay" id="courseModal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close details">✕</button>
+    <h3 id="modalTitle"></h3>
+    <p class="modal-duration" id="modalDuration"></p>
+    <p id="modalDesc"></p>
+    <p class="modal-subjects"><strong>Subjects / Focus:</strong> <span id="modalSubjects"></span></p>
+    <a href="index.html#about" class="btn btn-primary btn-small" id="modalContactBtn" data-nav-link>Contact Us About This Course</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
